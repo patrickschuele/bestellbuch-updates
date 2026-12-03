@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "notes": "Saisons zum Umschalten, alte Excel-Listen übernehmen, automatische Updates",
-  "pub_date": "2026-12-02T01:13:13.745Z",
+  "version": "0.2.1",
+  "notes": "Drucken über den Druckdialog des Systems (Mac-Fix)",
+  "pub_date": "2026-12-03T22:48:02.744Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESEFFOWNZNTRPN0lOTzI5QmJER04xbHlKejRTWmdmR3hVS0FpR1g4SWUxREN4TzlsTWFkdXkveTFIaHIxSHI1SExYN2RhVE5IemZicVpEZjNsK3BJc2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTczOTg3CWZpbGU6QmVzdGVsbGJ1Y2hfMC4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wCkxleUxtS3Zld2VsSTZ1MmdXb0hvUk1yWVh5TUVGSnZqc0d3SHZHWWcvQ05vQmVreUJJOW4vTEdoWHNRN0xiUHJlNHBzTG80dkwwR3pLT2M0V1Bkb0NnPT0K",
-      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.2.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESE9xOXUzTkEzYUJxMWxNYXNCMXZmMzM4ZkFUUjBmMzN5aHljYnp3Q1k2NWZSZXZrOElEdjBYVndFY3hrYXRHcmJPU3dxYldPcnF5YXdqdW9FeUwvbUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM4MDc3CWZpbGU6QmVzdGVsbGJ1Y2hfMC4yLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xCnhvOWxKZkNRdzVRWlNxdmdhUVlLOGdRZmpMSHhjRVMyZjViblVucjZ5eFJlRFNSNmI1NUUrOE9jeUI1bVV3Ykt5dEZWeGdvbUdyZ3FKUHlJRVMxc0FRPT0K",
+      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.2.1_x64-setup.exe"
     }
   }
 }
