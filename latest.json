@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1",
-  "notes": "Drucken über den Druckdialog des Systems (Mac-Fix)",
-  "pub_date": "2026-12-03T22:48:02.744Z",
+  "version": "0.3.0",
+  "notes": "Einstellungen für Abholtage, Saison und Kategorien, Produkte löschen, Sicherung zurückspielen, Kurzanleitung",
+  "pub_date": "2026-12-04T09:29:37.671Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESE9xOXUzTkEzYUJxMWxNYXNCMXZmMzM4ZkFUUjBmMzN5aHljYnp3Q1k2NWZSZXZrOElEdjBYVndFY3hrYXRHcmJPU3dxYldPcnF5YXdqdW9FeUwvbUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzM4MDc3CWZpbGU6QmVzdGVsbGJ1Y2hfMC4yLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xCnhvOWxKZkNRdzVRWlNxdmdhUVlLOGdRZmpMSHhjRVMyZjViblVucjZ5eFJlRFNSNmI1NUUrOE9jeUI1bVV3Ykt5dEZWeGdvbUdyZ3FKUHlJRVMxc0FRPT0K",
-      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.2.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESEw2OTdpY2NYbGI1SmlGUWRRdG1YNUZuY2dUU2Yzb3FNRy9jNGZjTWJoVTE5RlVHbzVHN253TFl3WWU5L0hPa1BER01yZVorSUYvcG0yTHdOME9mM0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc2NTcwCWZpbGU6QmVzdGVsbGJ1Y2hfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wClJ6djh2NkZCbnY4aUZnb2ZuUnpnbWtVc2hCM2IwZklFbGNzWGNJaG1EQUdaSGxXRnhZS256aGdVd01rK0ErSklrYlRiQ2I0d1dtMDRVSVJncHpwSERRPT0K",
+      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.3.0_x64-setup.exe"
     }
   }
 }
