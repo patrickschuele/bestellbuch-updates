@@ -1,11 +1,11 @@
 {
-  "version": "0.3.0",
-  "notes": "Einstellungen für Abholtage, Saison und Kategorien, Produkte löschen, Sicherung zurückspielen, Kurzanleitung",
-  "pub_date": "2026-12-04T09:29:37.671Z",
+  "version": "0.4.0",
+  "notes": "Handlisten aus der alten Excel, Arbeitszettel passen auf A4, Bestellkarten mit langen Texten",
+  "pub_date": "2026-12-04T16:09:01.887Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESEw2OTdpY2NYbGI1SmlGUWRRdG1YNUZuY2dUU2Yzb3FNRy9jNGZjTWJoVTE5RlVHbzVHN253TFl3WWU5L0hPa1BER01yZVorSUYvcG0yTHdOME9mM0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzc2NTcwCWZpbGU6QmVzdGVsbGJ1Y2hfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wClJ6djh2NkZCbnY4aUZnb2ZuUnpnbWtVc2hCM2IwZklFbGNzWGNJaG1EQUdaSGxXRnhZS256aGdVd01rK0ErSklrYlRiQ2I0d1dtMDRVSVJncHpwSERRPT0K",
-      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.3.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESExKU1FiSy9yczRiTC9qMWRvWXJ6ZXAvTWVmREIvVzQwUmY3TGk5MkJjNndNNzZqUVBYR3RER3dIQWczbFMwSVhpKy9wRDdCQi8yWk4vTWp2NFhuSHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDAwNTMwCWZpbGU6QmVzdGVsbGJ1Y2hfMC40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4wCjZnMXhRVnY0aHdRZHRJaWJ4SlFtMGwvWk9GbkFlQXIzczhkNFRnTG5nY3NZQkNwR25rbWRmT3crNXZvOWRQMVNSRHo2WXIrUDI1R0QvOTVheXZ0MkNBPT0K",
+      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.4.0_x64-setup.exe"
     }
   }
 }
