@@ -1,11 +1,11 @@
 {
-  "version": "0.5.0",
-  "notes": "Neues Rot, Arbeitszettel mit Telefon, Päckchen- und Kassen-Nr., Saison entfernen",
-  "pub_date": "2026-12-15T23:04:14.866Z",
+  "version": "0.5.1",
+  "notes": "Neuer Arbeitszettel „Weitere Produkte“: alles ohne eigenen Zettel steht jetzt dort",
+  "pub_date": "2026-12-15T23:17:15.697Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESERhb0VQNVp1R1dJSTNTTTY0Tlk5RWxhYnRFTloxYTVIaTFDbUh6aDlFelY2dlE3akIvQnd5QmxoTkNVeVhPR3RzYUJQcGRRT1ZIVDBxcWNYaERXM0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc1ODQ3CWZpbGU6QmVzdGVsbGJ1Y2hfMC41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4wCnNrRjR5S3JkVkN0WGVFTTQ3b0kybExoR3BjNG1yWk5lUEhRVEwzL0hvSEgzRUt6RjVpVFd0Qndud0h6d2QwTzB3K2k1TUZlVGcvRStsVEM5L29uS0RRPT0K",
-      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESE9aQW84MCtVNHBCV0JMWFhXcS9PcGE3dndWd0QrejVhQlYzTEVRQUtvZklGYU5weUtETmhiYk5zaklOemhGUkRDRmFxVEhmVG1RWjkreTZsR3MvSGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc2NjI5CWZpbGU6QmVzdGVsbGJ1Y2hfMC41LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xCndSTXlIbGNZMVMwaVg4QWkwK1JHRnFVWmVDaXBDWVVqOWVmWGxNYmp1emRwa0djMVZjY2xYOXN0RVZNelBkK2VWaFFQb0Vjc3pxaWc4UmUvSGZjbEJBPT0K",
+      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.5.1_x64-setup.exe"
     }
   }
 }
