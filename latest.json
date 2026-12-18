@@ -1,11 +1,11 @@
 {
-  "version": "0.5.1",
-  "notes": "Neuer Arbeitszettel „Weitere Produkte“: alles ohne eigenen Zettel steht jetzt dort",
-  "pub_date": "2026-12-15T23:17:15.697Z",
+  "version": "0.5.2",
+  "notes": "Suchfeld in der Übersicht, eigene Arbeitszettel anlegen unter Einstellungen",
+  "pub_date": "2026-12-18T13:29:48.218Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESE9aQW84MCtVNHBCV0JMWFhXcS9PcGE3dndWd0QrejVhQlYzTEVRQUtvZklGYU5weUtETmhiYk5zaklOemhGUkRDRmFxVEhmVG1RWjkreTZsR3MvSGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc2NjI5CWZpbGU6QmVzdGVsbGJ1Y2hfMC41LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4xCndSTXlIbGNZMVMwaVg4QWkwK1JHRnFVWmVDaXBDWVVqOWVmWGxNYmp1emRwa0djMVZjY2xYOXN0RVZNelBkK2VWaFFQb0Vjc3pxaWc4UmUvSGZjbEJBPT0K",
-      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.5.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESEsyYkgrUXNKdDhsRFY4RlJzU3dOc2JKNHRaVlNQWWcraTk4WHh4bHpEUFluZlVBYjNOZFFuMXVTZHZCdlpORnVHL1ZzQUV0MjF3RStCTUtIQ3BibVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjAwNTgzCWZpbGU6QmVzdGVsbGJ1Y2hfMC41LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4yCi9pd3JkQVJ3NjJGQUFralZnQUVrZmpyV0U4VnNzTDRuZ2hPSDlDSk9YNkQvOUFzaXhBVm5acVdMcjZPdjAzVFZyUUNmV0VjVUtSNFNzOHo5d3JRVUFnPT0K",
+      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.5.2_x64-setup.exe"
     }
   }
 }
