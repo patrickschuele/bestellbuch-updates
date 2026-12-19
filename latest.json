@@ -1,11 +1,11 @@
 {
-  "version": "0.5.3",
-  "notes": "Farben für Abholtage, Positionen direkt ändern",
-  "pub_date": "2026-12-19T17:45:22.415Z",
+  "version": "0.5.4",
+  "notes": "Tagesknöpfe ganz in der Farbe des Abholtags",
+  "pub_date": "2026-12-19T18:21:43.570Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESEdPall3MG5Hc0l0bXExUWg4RVVvVW0veTR6RVpvVVlSTHFUSGwxL21ZQ0Rpb2xlaFFGQmVFdkpQTnAyNVlnbjZ0RnpCZGRRK0ZDN3lKMWxuTG9nNHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzAyMzE3CWZpbGU6QmVzdGVsbGJ1Y2hfMC41LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS4zCmMvS0FrNXU0Q0Z3NmkxOC84SGMyRGs5MzhmNldSTklrZG52d2JtRzFBcGZqcWJlSFVpd0tZTkRneEVJUUcwU2dUaGJWek5UaE83VVVwaUd1bjZoYURnPT0K",
-      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.5.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESEVwcUorZE9Sd0pOdmdWVEp3WFJLQzQzaXViZHNteGZIb3djbU5zZDlwUG9nNFlnMGZ4YkRpSG1vY1hXVkxGbldML2F2Uk1yaS9hTHlxVGYzV0IyeUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA0NDk4CWZpbGU6QmVzdGVsbGJ1Y2hfMC41LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40CkFFcklDWFc3SEI2QW1XL1V0UEZLMldwcGthT0I4MVRtbDA0MkIwaFJCSXZub1dOV1R1aS9DNk9kVzBJY2xWc0dPcDBxbDFqVFFkYldoSy9ReWdBQUJnPT0K",
+      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.5.4_x64-setup.exe"
     }
   }
 }
