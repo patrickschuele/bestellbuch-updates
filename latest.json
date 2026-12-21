@@ -1,11 +1,11 @@
 {
-  "version": "0.5.4",
-  "notes": "Tagesknöpfe ganz in der Farbe des Abholtags",
-  "pub_date": "2026-12-19T18:21:43.570Z",
+  "version": "0.5.5",
+  "notes": "Abholliste wird alphabetisch nach Namen gedruckt",
+  "pub_date": "2026-12-21T09:37:20.470Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESEVwcUorZE9Sd0pOdmdWVEp3WFJLQzQzaXViZHNteGZIb3djbU5zZDlwUG9nNFlnMGZ4YkRpSG1vY1hXVkxGbldML2F2Uk1yaS9hTHlxVGYzV0IyeUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzA0NDk4CWZpbGU6QmVzdGVsbGJ1Y2hfMC41LjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS40CkFFcklDWFc3SEI2QW1XL1V0UEZLMldwcGthT0I4MVRtbDA0MkIwaFJCSXZub1dOV1R1aS9DNk9kVzBJY2xWc0dPcDBxbDFqVFFkYldoSy9ReWdBQUJnPT0K",
-      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.5.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESENISkJBWVU0cm0vVHlyTGMxRzBWalVZbHZYbksrKzZ3aDRndlNKL081NnltdnAyOXBlbGV2Sm9SSmcvYkRhQTZ6RzJsUThjbS9WN3RmOHJaNkNMeWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ1ODM1CWZpbGU6QmVzdGVsbGJ1Y2hfMC41LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS41CitQY0x4OWhUMExyR1ZzNjY2TFBiWitnL3FrOHBtbDFjVGRZUk5GVXhXUnNmSkkzdUVBSzJ1eWJjMkVtaXUwMXcyTURUK0UzU2gxaXJiQkkxRGs2N0F3PT0K",
+      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.5.5_x64-setup.exe"
     }
   }
 }
