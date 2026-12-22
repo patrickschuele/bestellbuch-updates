@@ -1,11 +1,11 @@
 {
-  "version": "0.5.6",
-  "notes": "Übersicht: Abholtage lassen sich an- und abwählen, die Summe rechnet nur die gewählten Tage.",
-  "pub_date": "2026-12-21T15:04:50.931Z",
+  "version": "0.5.7",
+  "notes": "Bestellungen als gerichtet abhaken, Fortschritt je Abholtag, Kacheln zum Ausschneiden drucken, bessere Darstellung bei vielen Tagen und am Laptop",
+  "pub_date": "2026-12-22T20:08:46.732Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESERkRmppWEdLMkFXNjdjRmtpNEpRbXVyaGgxOHprMlF0ZkkyOUQweWNMQ0dmY2RleVNaZ1ZUU05IOVZudERYLzNrcVlmdzRUaTkxUDlQNittMzFlb2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODY1NDg1CWZpbGU6QmVzdGVsbGJ1Y2hfMC41LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS42CmNTUTVUU01XQmpHZTV3dlVDN21OSVVmcmFleDNkQkUxeVF2YmJJcnNmem9TQ0FQdlJrWVNEQkpqeGZwRzNSa2hvVzB1SG5Sc0pVRFU1djdZSER4ZERBPT0K",
-      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.5.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSTVd6clZGSy9ESEgrN3dnd3dYRExrMXQvdHhBbXZaUkRjS2VGNXlSNGZjbzkzUUVjeVpzTVdaYm1yOXpCM2lhUzFGNlZEejZTam5tR3hGMWxKWU1xRzNYbkJmK0M5eUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTcwMTE5CWZpbGU6QmVzdGVsbGJ1Y2hfMC41LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNS43ClRmZ2NrQ2hmYWM2c0VYeElFNGh5VzBnU2NIR1NPUEhxM1JSUTBOWHhyeXBwRlpJdkxaUWVFMFBNRkhidVQ4VjdWeVpCSjBMYnVpTnY2KzNyUXZNUUJBPT0K",
+      "url": "https://raw.githubusercontent.com/patrickschuele/bestellbuch-updates/main/Bestellbuch_0.5.7_x64-setup.exe"
     }
   }
 }
